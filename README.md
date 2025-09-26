@@ -1,1 +1,1 @@
-"Add game file
+"Add game index.html"
